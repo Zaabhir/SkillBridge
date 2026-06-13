@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chat | SkillBridge</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <nav>
+        <h2>SkillBridge</h2>
+        <ul>
+            <li><a href="/dashboard">Dashboard</a></li>
+<li><a href="/profile">Profile</a></li>
+<li><a href="/search">Search</a></li>
+<li><a href="/request">Requests</a></li>
+<li><a href="/chat">Chat</a></li>
+<li><a href="/">Logout</a></li>
+        </ul>
+    </nav>
+
+    <section class="chat-section">
+        <div class="chat-box">
+
+            <div class="chat-header">
+                <h2>Chat with Rahul Kumar</h2>
+                <p>JavaScript Mentor</p>
+            </div>
+
+            <div class="chat-messages">
+                <div class="message received">
+                    Hi! I can help you learn JavaScript.
+                </div>
+
+                <div class="message sent">
+                    Great! I can teach you Python.
+                </div>
+
+                <div class="message received">
+                    Perfect. When should we start?
+                </div>
+            </div>
+
+            <div class="chat-input">
+                <input type="text" placeholder="Type your message...">
+                <button>Send</button>
+            </div>
+
+        </div>
+    </section>
+<footer>© 2026 SkillBridge | Developed by Jai Prakash</footer>
+</body>
+</html>

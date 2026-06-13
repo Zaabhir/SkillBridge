@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Requests | SkillBridge</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <nav>
+        <h2>SkillBridge</h2>
+        <ul>
+           <li><a href="/">Home</a></li>
+            <li><a href="/login">Login</a></li>
+            <li><a href="/register">Register</a></li>
+            <li><a href="/dashboard">Dashboard</a></li>
+            <li><a href="/profile">Profile</a></li>
+            <li><a href="/search">Search</a></li>
+            <li><a href="/request">Request</a></li>
+            <li><a href="/feedback">Feedback</a></li>
+        </ul>
+    </nav>
+
+    <section class="request-section">
+
+        <h1>Skill Swap Requests</h1>
+
+{% if requests_data %}
+    {% for req in requests_data %}
+        <div class="request-card">
+            <h3>{{ req[1] }}</h3>
+            <p><strong>Requested Skill:</strong> {{ req[2] }}</p>
+            <p><strong>Status:</strong> {{ req[3] }}</p>
+
+            <form action="/update-request" method="POST">
+                <input type="hidden" name="request_id" value="{{ req[0] }}">
+                <button class="accept-btn" name="status" value="Accepted">Accept</button>
+                <button class="reject-btn" name="status" value="Rejected">Reject</button>
+            </form>
+        </div>
+    {% endfor %}
+{% else %}
+    <p>No requests found.</p>
+{% endif %}
+
+
+    </section>
+<footer>© 2026 SkillBridge | Developed by Jai Prakash</footer>
+</body>
+</html>

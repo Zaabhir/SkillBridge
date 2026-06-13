@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Skills | SkillBridge</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <nav>
+        <h2>SkillBridge</h2>
+        <ul>
+            <li><a href="/dashboard">Dashboard</a></li>
+<li><a href="/profile">Profile</a></li>
+<li><a href="/search">Find Skills</a></li>
+<li><a href="/add-skill">Add Skills</a></li>
+<li><a href="/request">Requests</a></li>
+<li><a href="/logout">Logout</a></li>
+        </ul>
+    </nav>
+
+    <section class="add-skill-section">
+        <div class="skill-form-card">
+            <h1>Add Your Skills</h1>
+            <p>Tell others what you can teach and what you want to learn.</p>
+
+            <form action="/add-skill" method="POST">
+
+                <label for="teach">Skill I Can Teach</label>
+                <input
+                    type="text"
+                    id="teach"
+                    name="offered_skill"
+                    placeholder="Example: Python, HTML, Excel"
+                    required
+                >
+
+                <label for="learn">Skill I Want to Learn</label>
+                <input
+                    type="text"
+                    id="learn"
+                    name="wanted_skill"
+                    placeholder="Example: JavaScript, Graphic Design"
+                    required
+                >
+
+                <label for="level">Experience Level</label>
+                <select id="level" name="level" required>
+                    <option value="">Select Level</option>
+                    <option>Beginner</option>
+                    <option>Intermediate</option>
+                    <option>Advanced</option>
+                    <option>Expert</option>
+                </select>
+
+                <label for="description">Description</label>
+                <textarea
+                    id="description"
+                    name="description"
+                    placeholder="Write a short description about your skills..."
+                    required
+                ></textarea>
+
+                <button type="submit">Save Skills</button>
+
+            </form>
+        </div>
+    </section>
+<footer>© 2026 SkillBridge | Developed by Jai Prakash</footer>
+</body>
+</html>

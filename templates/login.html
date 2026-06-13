@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | SkillBridge</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <div class="form-container">
+        <h1>Welcome Back</h1>
+        <p>Login to your SkillBridge account</p>
+
+        <form action="/login" method="POST">
+            <label for="email">Email Address</label>
+            <input
+                type="email"
+                id="email"
+                 name="email"
+                placeholder="Enter your email"
+                required
+            >
+
+            <label for="password">Password</label>
+            <input
+                type="password"
+                id="password"
+                name="password"
+                placeholder="Enter your password"
+                required
+            >
+
+            <button type="submit">Login</button>
+
+            <div class="extra-options">
+    <label>
+        <input type="checkbox">
+        Remember Me
+    </label>
+
+    <a href="#">Forgot Password?</a>
+</div>
+        </form>
+
+        <p class="link-text">
+            Don't have an account?
+            <a href="/register">Register here</a>
+        </p>
+    </div>
+<footer>© 2026 SkillBridge | Developed by Jai Prakash</footer>
+</body>
+</html>

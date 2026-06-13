@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profile | SkillBridge</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+  <nav>
+    <h2>SkillBridge</h2>
+    <ul>
+     <li><a href="/">Home</a></li>
+            <li><a href="/login">Login</a></li>
+            <!-- <li><a href="/register">Register</a></li> -->
+            <li><a href="/dashboard">Dashboard</a></li>
+            <li><a href="/profile">Profile</a></li>
+            <li><a href="/search">Search</a></li>
+            <li><a href="/request">Request</a></li>
+            <li><a href="/feedback">Feedback</a></li>
+            <li><a href="/edit-profile">Edit Profile</a></li>
+            <li><a href="/logout">Logout</a></li>
+            
+    </ul>
+  </nav>
+
+  <section class="profile-section">
+    <div class="profile-card">
+      <img src="https://via.placeholder.com/120" alt="Profile Picture">
+
+      <h1>{{ user[0] }}</h1>
+<p>{{ user[1] }}</p>
+
+      <h3>About Me</h3>
+      <p>{{ user[2] }}</p>
+
+      <h3>Skills I Can Teach</h3>
+      <div class="skill-tags">
+        <span>Python</span>
+        <span>HTML</span>
+        <span>CSS</span>
+      </div>
+
+      <h3>Skills I Want to Learn</h3>
+      <div class="skill-tags">
+        <span>JavaScript</span>
+        <span>Graphic Design</span>
+      </div>
+
+      <a href="/dashboard" class="profile-btn">Back to Dashboard</a>
+    </div>
+  </section>
+
+  
+<footer>© 2026 SkillBridge | Developed by Jai Prakash</footer>
+</body>
+</html>

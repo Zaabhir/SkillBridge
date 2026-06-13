@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard | SkillBridge</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+  <nav>
+    <h2>SkillBridge</h2>
+    <ul>
+      <ul>
+    <li><a href="/dashboard">Dashboard</a></li>
+    <li><a href="/profile">Profile</a></li>
+    <li><a href="/search">Find Skills</a></li>
+    <li><a href="/add-skill">Add Skills</a></li>
+    <li><a href="/request">Requests</a></li>
+    <li><a href="/logout">Logout</a></li>
+</ul>
+  </nav>
+
+  <section class="dashboard">
+    <h1>Welcome Back, {{ username }} 👋</h1>
+    <p>Manage your skills, requests, and learning partners.</p>
+
+    <div class="dashboard-cards">
+
+      <div class="dash-card">
+        <h3>Skills Offered</h3>
+        <p>Python, HTML, CSS</p>
+      </div>
+
+      <div class="dash-card">
+        <h3>Skills Wanted</h3>
+        <p>JavaScript, Graphic Design</p>
+      </div>
+
+      <div class="dash-card">
+        <h3>Swap Requests</h3>
+        <p>3 Pending Requests</p>
+      </div>
+
+    </div>
+
+    <h2>Recommended Skill Partners</h2>
+
+    <div class="partner-card">
+      <h3>Rahul Kumar</h3>
+      <p><strong>Teaches:</strong> JavaScript</p>
+      <p><strong>Wants to Learn:</strong> Python</p>
+      <button>Send Request</button>
+    </div>
+
+    <div class="partner-card">
+      <h3>Priya Sharma</h3>
+      <p><strong>Teaches:</strong> Graphic Design</p>
+      <p><strong>Wants to Learn:</strong> HTML & CSS</p>
+      <button>Send Request</button>
+    </div>
+
+  </section>
+<footer>© 2026 SkillBridge | Developed by Jai Prakash</footer>
+</body>
+</html>

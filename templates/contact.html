@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | SkillBridge</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <nav>
+        <h2>SkillBridge</h2>
+        <ul>
+            <li><a href="/">Home</a></li>
+<li><a href="/dashboard">Dashboard</a></li>
+<li><a href="/profile">Profile</a></li>
+<li><a href="/add-skill">Add Skills</a></li>
+<li><a href="/search">Search</a></li>
+<li><a href="/request">Requests</a></li>
+<li><a href="/chat">Chat</a></li>
+<li><a href="/feedback">Feedback</a></li>
+<li><a href="/notification">Notifications</a></li>
+<li><a href="/about">About</a></li>
+<li><a href="/contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section class="contact-section">
+
+        <div class="contact-card">
+
+            <h1>Contact Us</h1>
+            <p>
+                Have questions, suggestions, or feedback?  
+                We'd love to hear from you.
+            </p>
+
+            <form>
+
+                <label for="name">Full Name</label>
+                <input
+                    type="text"
+                    id="name"
+                    placeholder="Enter your name"
+                    required
+                >
+
+                <label for="email">Email Address</label>
+                <input
+                    type="email"
+                    id="email"
+                    placeholder="Enter your email"
+                    required
+                >
+
+                <label for="subject">Subject</label>
+                <input
+                    type="text"
+                    id="subject"
+                    placeholder="Enter subject"
+                    required
+                >
+
+                <label for="message">Message</label>
+                <textarea
+                    id="message"
+                    placeholder="Write your message..."
+                    required
+                ></textarea>
+
+                <button type="submit">Send Message</button>
+
+            </form>
+
+        </div>
+
+    </section>
+<footer>© 2026 SkillBridge | Developed by Jai Prakash</footer>
+</body>
+</html>

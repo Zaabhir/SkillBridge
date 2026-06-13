@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register | SkillBridge</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <div class="form-container">
+
+        <h1>Create Account</h1>
+        <p>Join SkillBridge and start exchanging skills</p>
+
+        <form action="/register" method="POST">
+
+            <label for="name">Full Name</label>
+            <input
+                type="text"
+                id="name"
+                name="fullname"
+                placeholder="Enter your full name"
+                required
+            >
+
+            <label for="email">Email Address</label>
+            <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="Enter your email"
+                required
+            >
+
+            <label for="password">Password</label>
+            <input
+                type="password"
+                id="password"
+                name="password"
+                placeholder="Create password"
+                required
+            >
+
+            <label for="confirm-password">Confirm Password</label>
+            <input
+                type="password"
+                id="confirm-password"
+                name="confirm_password"
+                placeholder="Confirm password"
+                required
+            >
+
+            <label for="offered">Skill You Can Teach</label>
+            <input
+                type="text"
+                id="offered"
+                name="offered"
+                placeholder="Example: Python, HTML, Excel"
+                required
+            >
+
+            <label for="wanted">Skill You Want to Learn</label>
+            <input
+                type="text"
+                id="wanted"
+                name="wanted"
+                placeholder="Example: Graphic Design, JavaScript"
+                required
+            >
+
+            <button type="submit">Register</button>
+
+        </form>
+
+        <p class="link-text">
+            Already have an account?
+            <a href="/login">Login here</a>
+        </p>
+
+    </div>
+
+    <footer>
+        © 2026 SkillBridge | Developed by Jai Prakash
+    </footer>
+
+</body>
+</html>

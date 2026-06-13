@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Find Skills | SkillBridge</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+  <nav>
+    <h2>SkillBridge</h2>
+    <ul>
+      <li><a href="/">Home</a></li>
+      <li><a href="/dashboard">Dashboard</a></li>
+      <li><a href="/profile">Profile</a></li>
+      <li><a href="/add-skill">Add Skills</a></li>
+      <li><a href="/search">Search</a></li>
+      <li><a href="/request">Request</a></li>
+      <li><a href="/feedback">Feedback</a></li>
+    </ul>
+  </nav>
+
+  <section class="search-section">
+    <h1>Find Skill Partners</h1>
+    <p>Search people who can teach the skill you want to learn.</p>
+
+    <form action="/search" method="POST" class="search-box">
+      <input
+        type="text"
+        name="skill"
+        placeholder="Search skill like JavaScript, Python, Design"
+        required
+      >
+      <button type="submit">Search</button>
+    </form>
+
+    <div id="results">
+
+      {% if results %}
+        {% for user in results %}
+          <div class="partner-card">
+            <h3>{{ user[0] }}</h3>
+            <p><strong>Teaches:</strong> {{ user[1] }}</p>
+            <p><strong>Wants to Learn:</strong> {{ user[2] }}</p>
+            <form action="/send-request" method="POST">
+    <input type="hidden" name="receiver" value="{{ user[0] }}">
+    <input type="hidden" name="skill" value="{{ user[1] }}">
+    <button type="submit">Send Request</button>
+</form>
+          </div>
+        {% endfor %}
+      {% else %}
+        <p>No results found. Search for a skill.</p>
+      {% endif %}
+
+    </div>
+  </section>
+
+  <footer>© 2026 SkillBridge | Developed by Jai Prakash</footer>
+
+</body>
+</html>

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edit Profile | SkillBridge</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <nav>
+        <h2>SkillBridge</h2>
+        <ul>
+            <li><a href="/">Home</a></li>
+<li><a href="/dashboard">Dashboard</a></li>
+<li><a href="/profile">Profile</a></li>
+<li><a href="/search">Search</a></li>
+<li><a href="/request">Requests</a></li>
+<li><a href="/feedback">Feedback</a></li>
+<li><a href="/add-skill">Add Skills</a></li>
+        </ul>
+    </nav>
+
+    <section class="edit-profile-section">
+
+        <div class="edit-profile-card">
+
+            <h1>Edit Profile</h1>
+
+            <form action="/edit-profile" method="POST">
+
+                <label for="name">Full Name</label>
+                <input type="text" id="name" name="fullname" placeholder="Enter your name" required>
+
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+                <label for="photo">Profile Photo</label>
+                <input
+                    type="file"
+                    id="photo"
+                >
+
+                <label for="bio">Bio</label>
+                <textarea id="bio" name="bio" placeholder="Tell others about yourself"></textarea>
+
+                <label for="teach">Skills You Can Teach</label>
+                <input
+                    type="text"
+                    id="teach"
+                    placeholder="Python, HTML, CSS"
+                >
+
+                <label for="learn">Skills You Want to Learn</label>
+                <input
+                    type="text"
+                    id="learn"
+                    placeholder="JavaScript, UI Design"
+                >
+
+                <button type="submit">
+                    Update Profile
+                </button>
+
+            </form>
+
+        </div>
+
+    </section>
+<footer>© 2026 SkillBridge | Developed by Jai Prakash</footer>
+</body>
+</html>
